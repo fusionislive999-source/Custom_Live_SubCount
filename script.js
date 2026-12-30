@@ -14,7 +14,7 @@ const goalDisplay = document.getElementById('goalDisplay');
 const percentText = document.getElementById('percentText');
 
 // state
-let current = 697;   // demo starting value so you immediately see the bar (change to 0 if you want)
+let current = 3;   // demo starting value so you immediately see the bar (change to 0 if you want)
 let display = current;
 
 // format with commas
