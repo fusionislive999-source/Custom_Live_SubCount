@@ -2,7 +2,7 @@
 // Shows demo values immediately; optionally polls YouTube if you set apiKey/channelId.
 
 const apiKey = "";           // put your API key here if you want live updates (or leave blank)
-const channelId = "UC0YmVcmg5clOtR9jqBy3y8w";        // put your channel id here if you want live updates
+const channelId = "";        // put your channel id here if you want live updates
 let goal = 50;             // subscriber goal (change as needed)
 let pollInterval = 15;       // seconds for API polling
 
